@@ -6,15 +6,7 @@
     },
     {
       "id": 1,
-      "name": "patching"
-    },
-    {
-      "id": 2,
       "name": "pothole"
-    },
-    {
-      "id": 3,
-      "name": "rutting"
     }
   ],
   "info": {
